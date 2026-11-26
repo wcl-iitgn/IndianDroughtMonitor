@@ -1,0 +1,12 @@
+# Rainfall forecast outlook initialized 2026-11-25
+
+Nationally, expected rainfall averages about 3.39 mm (7-day), 15 mm (15-day) and 28 mm (30-day).
+
+Regional outlook — expected rainfall (7 / 15 / 30-day):
+- North: 0.05 mm / 7.29 mm / 19 mm
+- Northwest: 0.00 mm / 0.23 mm / 4.31 mm
+- Northeast: 0.02 mm / 0.21 mm / 4.87 mm
+- East: 0.03 mm / 1.31 mm / 4.12 mm
+- Central: 0.00 mm / 1.23 mm / 9.52 mm
+- West: 0.22 mm / 4.11 mm / 19 mm
+- South: 18 mm / 66 mm / 103 mm
