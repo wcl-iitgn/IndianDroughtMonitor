@@ -1,6 +1,10 @@
 {
   "forecasts": [
     {
+      "date": "2026-12-02",
+      "label": "December 2, 2026"
+    },
+    {
       "date": "2026-11-25",
       "label": "November 25, 2026"
     },
