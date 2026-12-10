@@ -1,6 +1,8 @@
 # India Drought Monitor — National Summary for week ending 2026-12-09
 
-The national drought situation this week shows a significant distribution across the country. The total area experiencing drought conditions, specifically D0 or worse, was 45.5% of India. This figure has shown a contraction week-on-week, decreasing by 1.7 percentage points from 47.2% in the previous week. The cumulative distribution across the drought classes is as follows: Normal at 54.5%, D0+ at 45.5%, D1+ at 23.6%, D2+ at 9.0%, D3+ at 2.4%, and D4 at 0.5%. The states most affected by drought include Goa at 100.0%, Karnataka at 87.1%, Maharashtra at 85.4%, Arunachal Pradesh at 74.6%, Ladakh at 74.0%, and Tamil Nadu at 71.5%. Conversely, Dadra & Nagar Haveli and Daman & Diu reported 0.0% drought, Odisha 0.4%, Nagaland 2.0%, and Uttarakhand 5.9% in the least affected categories.
+The national drought situation this week shows a significant proportion of the country experiencing drought conditions. The cumulative area under the Normal class is 54.5%, while the combined area experiencing drought conditions D0 and above is 45.5%. The total drought area, categorized as D0 and above, was 45.5% this week, which represents a contraction of 1.7 percentage points compared to last week's 47.2%.
+
+The states most affected by drought conditions include Goa with 100.0%, Karnataka with 87.1%, Maharashtra with 85.4%, Arunachal Pradesh with 74.6%, Ladakh with 74.0%, and Tamil Nadu with 71.5%. Conversely, Dadra & Nagar Haveli and Daman & Diu reported 0.0% drought area, and Odisha reported 0.4%. Uttarakhand was the least affected state among those listed, with 5.9% of its area in drought.
 
 Regional conditions this week:
 - North: Moderate, scattered drought. About 37% of the area is in drought (D0–D4). Pockets of severe-or-worse conditions are present.
