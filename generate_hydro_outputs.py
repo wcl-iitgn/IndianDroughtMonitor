@@ -887,7 +887,7 @@ def main():
     ap = argparse.ArgumentParser(description="Generate IDM hydro maps, dashboards, PDF, and summaries.")
     ap.add_argument("--repo", default=".", help="Path to the IDM repo root (default: current dir)")
     ap.add_argument("--date", default=None, help="Forecast date YYYY_MM_DD (default: latest in Input/)")
-    ap.add_argument("--api", default="http://10.0.60.193:11434/api/generate", help="Ollama /api/generate URL")
+    ap.add_argument("--api", default="http://10.0.60.53:11434/api/generate", help="Ollama /api/generate URL")
     ap.add_argument("--model", default="gemma4:e2b", help="Ollama model name (prose generation)")
     ap.add_argument("--no-llm", action="store_true", help="Skip the LLM; use a template summary")
     ap.add_argument("--boundaries", default=None, help="Optional admin-boundary file (shapefile/GeoJSON) for outlines")
@@ -902,7 +902,7 @@ def main():
     ap.add_argument("--langs", nargs="*", default=None,
                     help="languages to build PDFs for (default: all in Texts/languages.json). "
                          "English is always built. e.g. --langs English Hindi Tamil")
-    ap.add_argument("--translate-api", default="http://10.0.60.193:11434/api/generate",
+    ap.add_argument("--translate-api", default="http://10.0.60.53:11434/api/generate",
                     help="Ollama /api/generate URL used to translate non-English PDF prose")
     ap.add_argument("--translate-model", default="gemma4:e2b",
                     help="Ollama model for translation (same model as prose by default)")

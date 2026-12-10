@@ -1,0 +1,12 @@
+# Drought (CDI) forecast outlook initialized 2026-12-09
+
+Forecast drought (D0–D4) is expected to cover about 47% of India at 7 days, 47% at 15 days and 40% at 30 days.
+
+Regional outlook — area in forecast drought (D0–D4) (7 / 15 / 30-day):
+- North: 34% / 31% / 35%
+- Northwest: 43% / 42% / 30%
+- Northeast: 55% / 62% / 59%
+- East: 18% / 27% / 22%
+- Central: 29% / 29% / 29%
+- West: 85% / 84% / 83%
+- South: 73% / 69% / 47%
