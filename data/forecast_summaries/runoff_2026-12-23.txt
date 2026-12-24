@@ -1,0 +1,12 @@
+# Runoff forecast outlook initialized 2026-12-23
+
+Nationally, expected runoff averages about 3.24 mm (7-day), 6.60 mm (15-day) and 13 mm (30-day).
+
+Regional outlook — expected runoff (7 / 15 / 30-day):
+- North: 4.73 mm / 8.60 mm / 17 mm
+- Northwest: 1.13 mm / 2.19 mm / 4.57 mm
+- Northeast: 4.59 mm / 9.85 mm / 19 mm
+- East: 6.45 mm / 14 mm / 27 mm
+- Central: 3.05 mm / 6.56 mm / 13 mm
+- West: 1.21 mm / 2.62 mm / 5.10 mm
+- South: 2.43 mm / 5.14 mm / 9.61 mm

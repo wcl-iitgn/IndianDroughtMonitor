@@ -1,9 +1,9 @@
 # India Drought Monitor — National Summary for week ending 2026-12-23
 
-The national drought situation this week shows a significant proportion of the country experiencing drought conditions. The cumulative distribution of drought classes is as follows: Normal at 53.4%, D0+ at 46.6%, D1+ at 24.7%, D2+ at 9.4%, D3+ at 2.2%, and D4 at 0.5%. The area affected by D0+ drought increased by 1.0 percentage point week-on-week, moving from 45.6% in the previous week to 46.6% this week. The states most affected by drought include Puducherry at 100.0%, Goa at 100.0%, Maharashtra at 89.1%, Karnataka at 88.3%, Telangana at 77.6%, and Tamil Nadu at 76.1%. Conversely, the least affected states are the NCT of Delhi and Dadra & Nagar Haveli and Daman & Diu, both at 0.0%, followed by Odisha at 0.6% and Himachal Pradesh at 2.0%.
+The national drought situation this week is characterized by a significant proportion of the area experiencing drought conditions. The cumulative distribution shows 52.7% in the Normal class, while 47.3% is in the D0+ category, indicating widespread dryness. The total drought area, measured by the D0+ class, increased to 47.3% this week compared to 45.6% in the previous week, representing an expansion of 1.7 percentage points week-on-week. The most affected states by area in any drought condition include Maharashtra at 89.1%, Karnataka at 88.3%, Tamil Nadu at 78.0%, Telangana at 77.6%, and Goa and Puducherry, both at 100.0% in drought. Conversely, the NCT of Delhi and Dadra & Nagar Haveli and Daman & Diu reported 0.0% drought, and Odisha and Uttarakhand reported 0.6% and 4.6% respectively, being the least affected regions.
 
 Regional conditions this week:
-- North: Moderate, scattered drought. About 27% of the area is in drought (D0–D4). Pockets of severe-or-worse conditions are present.
+- North: Moderate, scattered drought. About 31% of the area is in drought (D0–D4). Pockets of severe-or-worse conditions are present.
 - Northwest: Widespread drought. About 43% of the area is in drought (D0–D4). Pockets of severe-or-worse conditions are present.
 - Northeast: Widespread drought. About 53% of the area is in drought (D0–D4). A notable share is in severe-or-worse categories (D2–D4).
 - East: Moderate, scattered drought. About 24% of the area is in drought (D0–D4). Pockets of severe-or-worse conditions are present.
