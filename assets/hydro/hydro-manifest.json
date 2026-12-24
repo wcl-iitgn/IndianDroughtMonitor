@@ -1,6 +1,6 @@
 {
-  "month_label": "October 2026",
-  "generated": "2026-10-31",
+  "month_label": "November 2026",
+  "generated": "2026-11-30",
   "parameters": [
     {
       "key": "Rainfall",
@@ -25,28 +25,28 @@
           "role": "other"
         },
         {
+          "file": "December (Forecast).png",
+          "label": "December (Forecast)",
+          "role": "other"
+        },
+        {
           "file": "July.png",
           "label": "July",
           "role": "other"
         },
         {
-          "file": "June.png",
-          "label": "June",
+          "file": "November (2025*).png",
+          "label": "November (2025*)",
           "role": "other"
         },
         {
-          "file": "November (Forecast).png",
-          "label": "November (Forecast)",
+          "file": "November (Current).png",
+          "label": "November (Current)",
           "role": "other"
         },
         {
-          "file": "October (2025*).png",
-          "label": "October (2025*)",
-          "role": "other"
-        },
-        {
-          "file": "October (Current).png",
-          "label": "October (Current)",
+          "file": "October.png",
+          "label": "October",
           "role": "other"
         },
         {
@@ -74,13 +74,13 @@
           "role": "other"
         },
         {
-          "file": "July.png",
-          "label": "July",
+          "file": "December (Forecast).png",
+          "label": "December (Forecast)",
           "role": "other"
         },
         {
-          "file": "June.png",
-          "label": "June",
+          "file": "July.png",
+          "label": "July",
           "role": "other"
         },
         {
@@ -89,18 +89,18 @@
           "role": "other"
         },
         {
-          "file": "November (Forecast).png",
-          "label": "November (Forecast)",
+          "file": "November (2025*).png",
+          "label": "November (2025*)",
           "role": "other"
         },
         {
-          "file": "October (2025*).png",
-          "label": "October (2025*)",
+          "file": "November (Current).png",
+          "label": "November (Current)",
           "role": "other"
         },
         {
-          "file": "October (Current).png",
-          "label": "October (Current)",
+          "file": "October.png",
+          "label": "October",
           "role": "other"
         },
         {
@@ -128,6 +128,11 @@
           "role": "other"
         },
         {
+          "file": "December (Forecast).png",
+          "label": "December (Forecast)",
+          "role": "other"
+        },
+        {
           "file": "February (2022).png",
           "label": "February (2022)",
           "role": "other"
@@ -138,23 +143,18 @@
           "role": "other"
         },
         {
-          "file": "June.png",
-          "label": "June",
+          "file": "November (2025*).png",
+          "label": "November (2025*)",
           "role": "other"
         },
         {
-          "file": "November (Forecast).png",
-          "label": "November (Forecast)",
+          "file": "November (Current).png",
+          "label": "November (Current)",
           "role": "other"
         },
         {
-          "file": "October (2025*).png",
-          "label": "October (2025*)",
-          "role": "other"
-        },
-        {
-          "file": "October (Current).png",
-          "label": "October (Current)",
+          "file": "October.png",
+          "label": "October",
           "role": "other"
         },
         {
@@ -182,33 +182,33 @@
           "role": "other"
         },
         {
+          "file": "December (Forecast).png",
+          "label": "December (Forecast)",
+          "role": "other"
+        },
+        {
           "file": "July.png",
           "label": "July",
           "role": "other"
         },
         {
-          "file": "June.png",
-          "label": "June",
+          "file": "November (2025*).png",
+          "label": "November (2025*)",
           "role": "other"
         },
         {
-          "file": "November (Forecast).png",
-          "label": "November (Forecast)",
+          "file": "November (Current).png",
+          "label": "November (Current)",
+          "role": "other"
+        },
+        {
+          "file": "October.png",
+          "label": "October",
           "role": "other"
         },
         {
           "file": "October (2019).png",
           "label": "October (2019)",
-          "role": "other"
-        },
-        {
-          "file": "October (2025*).png",
-          "label": "October (2025*)",
-          "role": "other"
-        },
-        {
-          "file": "October (Current).png",
-          "label": "October (Current)",
           "role": "other"
         },
         {
@@ -231,6 +231,11 @@
           "role": "other"
         },
         {
+          "file": "December (Forecast).png",
+          "label": "December (Forecast)",
+          "role": "other"
+        },
+        {
           "file": "July.png",
           "label": "July",
           "role": "other"
@@ -241,28 +246,23 @@
           "role": "other"
         },
         {
-          "file": "June.png",
-          "label": "June",
-          "role": "other"
-        },
-        {
           "file": "June (2021).png",
           "label": "June (2021)",
           "role": "other"
         },
         {
-          "file": "November (Forecast).png",
-          "label": "November (Forecast)",
+          "file": "November (2025*).png",
+          "label": "November (2025*)",
           "role": "other"
         },
         {
-          "file": "October (2025*).png",
-          "label": "October (2025*)",
+          "file": "November (Current).png",
+          "label": "November (Current)",
           "role": "other"
         },
         {
-          "file": "October (Current).png",
-          "label": "October (Current)",
+          "file": "October.png",
+          "label": "October",
           "role": "other"
         },
         {
